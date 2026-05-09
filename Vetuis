@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VETUIS — Est. 2026</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Inter, sans-serif;
+      background: #0b0b0b;
+      color: #ffffff;
+    }
+
+    header {
+      padding: 30px 20px;
+      border-bottom: 1px solid #222;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 40px;
+      letter-spacing: 3px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 13px;
+      color: #aaa;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .box {
+      background: #111;
+      border: 1px solid #222;
+      border-radius: 12px;
+      padding: 20px;
+      margin-top: 15px;
+    }
+
+    h2 {
+      border-bottom: 1px solid #222;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+
+    h3 {
+      margin-top: 20px;
+      color: #fff;
+    }
+
+    ul {
+      padding-left: 20px;
+      color: #ccc;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .tag {
+      color: #3b82f6;
+      font-weight: 600;
+    }
+
+    .note {
+      background: #0f0f0f;
+      border-left: 4px solid #3b82f6;
+      padding: 15px;
+      margin-top: 15px;
+      font-style: italic;
+      color: #ccc;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      border-top: 1px solid #222;
+      font-size: 13px;
+      color: #888;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>VETUIS</h1>
+  <p>Est. 2026 • Street Luxury System</p>
+</header>
+
+<section class="section">
+
+  <h2>⚙️ Development Process</h2>
+
+  <div class="box">
+    <p>Now I'll create the backend API functions for managing products:</p>
+    <p>Now I'll create the web customer-facing storefront:</p>
+    <p>Now I'll create the admin page with password protection:</p>
+    <p>Now I'll create the mobile app storefront:</p>
+    <p>Perfect! Now let me update the web layout to include the Inter font:</p>
+  </div>
+
+</section>
+
+<section class="section">
+
+  <h2>🚀 Vetuis App Overview</h2>
+
+  <div class="box">
+
+    <h3>Perfect! Your Vetuis clothing brand app is ready!</h3>
+
+    <h3>📦 Database</h3>
+    <ul>
+      <li>Products table with name, description, price, image, category, sizes, stock status</li>
+      <li>4 sample products included</li>
+    </ul>
+
+    <h3>🧠 Backend API</h3>
+    <ul>
+      <li><span class="tag">List products</span> — filter by category & stock</li>
+      <li><span class="tag">Get product</span> — fetch single product</li>
+      <li><span class="tag">Create product</span> — add new products</li>
+      <li><span class="tag">Update product</span> — edit products</li>
+      <li><span class="tag">Delete product</span> — remove products</li>
+    </ul>
+
+    <h3>🌐 Web App</h3>
+    <ul>
+      <li><b>Storefront (/)</b> — browse products, categories, details</li>
+      <li>Buy Now → WhatsApp order system</li>
+      <li><b>Admin (/admin)</b> — password protected (vetuis2025)</li>
+    </ul>
+
+    <h3>📱 Mobile App</h3>
+    <ul>
+      <li>Same storefront experience as web</li>
+      <li>Smooth category navigation</li>
+      <li>WhatsApp ordering integration</li>
+    </ul>
+
+  </div>
+
+</section>
+
+<section class="section">
+
+  <h2>🎨 Design System</h2>
+
+  <div class="box">
+    <ul>
+      <li>Clean Inter typography</li>
+      <li>Ghost borders (#E5E7EB)</li>
+      <li>Pill-style badges for sizes/categories</li>
+      <li>Tab navigation design</li>
+      <li>Soft blue CTA buttons</li>
+      <li>Status indicator dots</li>
+    </ul>
+  </div>
+
+</section>
+
+<section class="section">
+
+  <h2>📱 How It Works</h2>
+
+  <div class="box">
+    <ul>
+      <li>Customers browse products on web/mobile</li>
+      <li>Click "Buy Now" → WhatsApp (+263 78 722 4265)</li>
+      <li>Admins log in at /admin using password <b>vetuis2025</b></li>
+    </ul>
+  </div>
+
+  <div class="note">
+    Elegant style in the street — where refinement meets everyday movement.
+  </div>
+
+</section>
+
+<footer>
+  VETUIS — Est. 2026
+</footer>
+
+</body>
+</html>
